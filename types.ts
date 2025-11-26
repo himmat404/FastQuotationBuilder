@@ -80,5 +80,11 @@ export const INITIAL_DATA: QuotationData = {
     accountNo: "925020021491258",
     bank: "Axis Bank ,THERMAX CHOWK PIMPRI"
   },
-  terms: "12 Months Brand Service Center Warranty without any physical damage."
+  terms: `12 Months Brand Service Center Warranty without any physical damage.
+  
+PAYMENT TERMS:
+50% ADVANCE ON ORDER CONFIRMATION.
+50% ON DELIVERY AT STORE.
+
+PAYMENT MODE- Online Transfer`
 };
